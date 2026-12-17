@@ -1,0 +1,14 @@
+# build output
+bin/
+obj/
+publish*/
+*.pdb
+training/
+
+# training data
+*.plain
+*.data
+
+# macOS
+.DS_Store
+release/
