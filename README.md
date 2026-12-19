@@ -55,3 +55,6 @@ suzu datagen <out.plain> <num_games> [nodes_per_move] [net_file]   # self-play d
 ## license
 
 gpl v3, code and nets. see [LICENSE](LICENSE)
+
+### disclaimer
+engine code create with the assistance from claude
